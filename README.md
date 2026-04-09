@@ -21,8 +21,8 @@
 
 ### 详细介绍
 
-- **项目故事**: 个人公众号**北冥w**文章 [40万字，我创造了自己的数字生命》](https://mp.weixin.qq.com/s/FK8jWGlwu2KpZ2WaWeH3yg)
-- **构建指南**: 个人公众号**北冥w**文章 [数字生命构建指南：从0到38万字个人库》](https://mp.weixin.qq.com/s/bD3peiuP8i7PUOjLyYF3nQ)
+- **项目故事**: 个人公众号**北冥w**文章 [40万字，我创造了自己的数字生命](https://mp.weixin.qq.com/s/FK8jWGlwu2KpZ2WaWeH3yg)
+- **构建指南**: 个人公众号**北冥w**文章 [数字生命构建指南：从0到38万字个人库](https://mp.weixin.qq.com/s/bD3peiuP8i7PUOjLyYF3nQ)
 - 欢迎阅读 & 关注！
 
 ---
